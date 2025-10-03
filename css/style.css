@@ -105,3 +105,45 @@ header nav a:hover {
     font-size: 0.9rem; /* Yazı boyutunu biraz küçültür */
     font-weight: bold;
 }
+/* ========================
+   Projects Section
+   ======================== */
+#projeler {
+    padding: 40px 0; /* Bölümün üstüne ve altına boşluk ekleyerek diğerlerinden ayırır */
+}
+
+#projeler .container {
+    display: flex;
+    flex-direction: column; /* Kartları varsayılan olarak alt alta dizer */
+    gap: 30px; /* Kartlar arasına dikey boşluk bırakır */
+}
+
+.project-card {
+    background-color: #fff; /* Kart arka planı beyaz */
+    border: 1px solid #ddd; /* İnce bir kenarlık */
+    border-radius: 8px; /* Kenarları yuvarlatır */
+    padding: 25px; /* Kartın iç boşluğu */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05); /* Hafif bir gölge efekti */
+    transition: transform 0.2s ease-in-out; /* Üzerine gelince animasyon için hazırlık */
+}
+
+.project-card:hover {
+    transform: translateY(-5px); /* Fare üzerine gelince kartı hafifçe yukarı kaldırır */
+}
+
+.project-card h3 {
+    color: #007bff; /* Proje başlığını ana tema rengimiz olan mavi yapar */
+    margin-bottom: 15px;
+}
+
+.project-card ul {
+    list-style: none; /* Liste noktalarını kaldırır */
+    padding: 0;
+    margin-top: 20px;
+}
+
+.project-card li {
+    margin-bottom: 10px;
+    color: #555;
+    line-height: 1.5;
+}
