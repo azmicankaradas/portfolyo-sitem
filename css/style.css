@@ -1,0 +1,15 @@
+/* Universal Reset: Tarayıcıların varsayılan boşluklarını sıfırlayarak
+   tüm cihazlarda daha tutarlı bir görünüm sağlarız. */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Sayfanın genel gövde stilleri */
+body {
+    font-family: sans-serif; /* Okunabilir, modern bir yazı tipi */
+    line-height: 1.6; /* Satırlar arası boşluk, okunabilirliği artırır */
+    background-color: #f4f4f4; /* Çok açık gri bir arka plan rengi */
+    color: #333; /* Koyu gri metin rengi, saf siyahtan daha yumuşaktır */
+}
