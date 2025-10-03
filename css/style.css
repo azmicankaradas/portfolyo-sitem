@@ -64,22 +64,53 @@ header nav a:hover {
 /* ========================
    Hero Section Styling
    ======================== */
+/* ========================
+   Hero Section Styling
+   ======================== */
 #hero {
-    min-height: 400px; /* Minimum yükseklik */
-    display: flex; /* İçeriği ortalamak için Flexbox */
-    align-items: center; /* Dikeyde ortala */
-    justify-content: center; /* Yatayda ortala */
-    text-align: center; /* Metni ortala */
+    background-color: #fff; /* Arka planı beyaz yaparak fotoğrafla daha iyi uyum sağlar */
+    min-height: 300px;
+    display: flex;
+    align-items: center;
+    padding: 40px 0;
 }
 
-#hero h1 {
-    font-size: 3rem; /* Ana başlık boyutu */
-    margin-bottom: 10px; /* Alt boşluk */
+.hero-container {
+    display: flex; /* Metin ve fotoğrafı yan yana getirir */
+    align-items: center; /* Dikeyde ortalar */
+    justify-content: space-between; /* Aralarına boşluk bırakarak iki uca yaslar */
+    gap: 40px; /* Aralarına minimum boşluk koyar */
 }
 
-#hero p {
-    font-size: 1.2rem; /* Açıklama metni boyutu */
-    color: #666; /* Daha yumuşak bir metin rengi */
+.hero-text h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.hero-text p {
+    font-size: 1.2rem;
+    color: #666;
+}
+
+.profile-photo {
+    max-width: 200px; /* Fotoğrafın maksimum genişliği */
+    height: 200px; /* Yüksekliği genişlikle aynı yaparak kare oranını korur */
+    border-radius: 50%; /* Fotoğrafı dairesel yapar */
+    object-fit: cover; /* Resmin orantısını bozmadan daireye sığmasını sağlar */
+    border: 5px solid #fff; /* Beyaz bir çerçeve ekler */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1); /* Hafif bir derinlik efekti */
+}
+
+/* Mobil Cihazlar için Medya Sorgusu */
+@media (max-width: 768px) {
+    .hero-container {
+        flex-direction: column; /* Küçük ekranlarda metin ve fotoğrafı alt alta getirir */
+        text-align: center; /* Metni ortalar */
+    }
+
+    .profile-photo {
+        margin-top: 30px; /* Fotoğrafla metin arasına boşluk koyar */
+    }
 }
 /* ========================
    About Me Section
