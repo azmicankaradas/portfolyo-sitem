@@ -13,3 +13,71 @@ body {
     background-color: #f4f4f4; /* Çok açık gri bir arka plan rengi */
     color: #333; /* Koyu gri metin rengi, saf siyahtan daha yumuşaktır */
 }
+/* ========================
+   Layout & Container
+   ======================== */
+.container {
+    max-width: 1100px; /* İçeriğin maksimum genişliği */
+    margin: 0 auto; /* Konteyneri yatayda ortalar */
+    padding: 0 20px; /* Kenarlardan iç boşluk bırakır */
+}
+
+/* ========================
+   Header Styling
+   ======================== */
+header {
+    background-color: #fff; /* Beyaz arka plan */
+    padding: 20px 0; /* Üstten ve alttan iç boşluk */
+    border-bottom: 1px solid #ddd; /* Altına ince bir çizgi */
+    position: sticky; /* Sayfa kaydırıldığında üstte sabit kalır */
+    top: 0;
+}
+
+header .container {
+    display: flex; /* Flexbox'ı etkinleştirir */
+    justify-content: space-between; /* Öğeleri iki uca yaslar (logo sola, nav sağa) */
+    align-items: center; /* Öğeleri dikeyde ortalar */
+}
+
+header p {
+    font-size: 1.5rem; /* İsim/Logo için yazı tipi boyutu */
+    font-weight: bold; /* Kalın yazı */
+}
+
+header nav ul {
+    list-style: none; /* Liste noktalarını kaldırır */
+    display: flex; /* Menü öğelerini yan yana dizer */
+    gap: 20px; /* Menü öğeleri arasına boşluk koyar */
+}
+
+header nav a {
+    text-decoration: none; /* Linklerin altındaki çizgiyi kaldırır */
+    color: #555; /* Link rengi */
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+header nav a:hover {
+    color: #007bff; /* Fare üzerine gelince link rengini değiştirir */
+}
+
+/* ========================
+   Hero Section Styling
+   ======================== */
+#hero {
+    min-height: 400px; /* Minimum yükseklik */
+    display: flex; /* İçeriği ortalamak için Flexbox */
+    align-items: center; /* Dikeyde ortala */
+    justify-content: center; /* Yatayda ortala */
+    text-align: center; /* Metni ortala */
+}
+
+#hero h1 {
+    font-size: 3rem; /* Ana başlık boyutu */
+    margin-bottom: 10px; /* Alt boşluk */
+}
+
+#hero p {
+    font-size: 1.2rem; /* Açıklama metni boyutu */
+    color: #666; /* Daha yumuşak bir metin rengi */
+}
