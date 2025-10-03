@@ -147,3 +147,44 @@ header nav a:hover {
     color: #555;
     line-height: 1.5;
 }
+/* ========================
+   Contact Section
+   ======================== */
+#iletisim {
+    padding: 40px 0;
+    text-align: center; /* Bölümdeki tüm metinleri ortalar */
+}
+
+.contact-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+    display: inline-block; /* Liste kutusunu içeriği kadar daraltır ve ortalanmasını sağlar */
+    text-align: left; /* Liste içindeki metinleri sola hizalar */
+}
+
+.contact-list li {
+    margin-bottom: 15px;
+    font-size: 1.1rem; /* Yazı tipini biraz büyütür */
+}
+
+.contact-list a {
+    text-decoration: none;
+    color: #007bff; /* Link rengini ana tema rengi yapar */
+}
+
+.contact-list a:hover {
+    text-decoration: underline; /* Linkin üzerine gelince altını çizer */
+}
+
+
+/* ========================
+   Footer Styling
+   ======================== */
+footer {
+    background-color: #333; /* Koyu gri arka plan */
+    color: #fff; /* Beyaz yazı rengi */
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px; /* Üstteki bölümle arasına boşluk koyar */
+}
