@@ -278,3 +278,24 @@ footer {
 .experience-item h3, .experience-item h4 {
     margin-bottom: 0;
 }
+/* ========================
+   Footer Social Links
+   ======================== */
+.social-links {
+    list-style: none;
+    padding: 0;
+    display: flex; /* Linkleri yan yana getirir */
+    justify-content: center; /* Ortalar */
+    gap: 20px; /* Aralarına boşluk bırakır */
+    margin-bottom: 15px; /* Altındaki telif hakkı yazısıyla arasına boşluk koyar */
+}
+
+.social-links a {
+    color: #fff; /* Beyaz link rengi */
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.social-links a:hover {
+    text-decoration: underline;
+}
