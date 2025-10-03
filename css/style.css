@@ -81,3 +81,27 @@ header nav a:hover {
     font-size: 1.2rem; /* Açıklama metni boyutu */
     color: #666; /* Daha yumuşak bir metin rengi */
 }
+/* ========================
+   About Me Section
+   ======================== */
+#hakkimda h3 {
+    margin-top: 20px; /* "My Skills" başlığı ile üstteki paragraf arasına boşluk */
+    margin-bottom: 10px;
+}
+
+.skills-list {
+    display: flex; /* Etiketleri yan yana dizer */
+    flex-wrap: wrap; /* Ekrana sığmazsa alt satıra geçer */
+    gap: 10px; /* Etiketler arasına boşluk bırakır */
+    list-style: none; /* Liste noktalarını kaldırır */
+    padding: 0; /* Tarayıcının varsayılan sol boşluğunu kaldırır */
+}
+
+.skills-list li {
+    background-color: #007bff; /* Mavi arka plan */
+    color: #fff; /* Beyaz yazı rengi */
+    padding: 8px 15px; /* Etiketin iç boşluğu */
+    border-radius: 5px; /* Kenarları yuvarlatır */
+    font-size: 0.9rem; /* Yazı boyutunu biraz küçültür */
+    font-weight: bold;
+}
