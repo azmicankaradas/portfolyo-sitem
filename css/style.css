@@ -228,3 +228,22 @@ footer {
     color: #555;
     line-height: 1.5;
 }
+/* ========================
+   Experience Section Logos
+   ======================== */
+.experience-header {
+    display: flex; /* Logoyu ve başlıkları yan yana getirir */
+    align-items: center; /* Dikey olarak ortalar */
+    gap: 20px; /* Logo ve başlıklar arasına boşluk koyar */
+    margin-bottom: 15px; /* Başlık grubuyla aşağıdaki liste arasına boşluk koyar */
+}
+
+.experience-logo {
+    max-height: 60px; /* Logoların maksimum yüksekliğini belirler, oranları korur */
+    width: auto; /* Genişliği otomatik ayarlar */
+}
+
+/* Mevcut başlıkların alt boşluklarını sıfırlayarak yeni düzene uyum sağlaması */
+.experience-item h3, .experience-item h4 {
+    margin-bottom: 0;
+}
